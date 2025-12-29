@@ -1,0 +1,35 @@
+Screen {
+    overflow: hidden;
+}
+
+#clock-container {
+    align: center middle;
+    height: 1fr;
+    width: 100%;
+}
+
+#small-message {
+    display: none;
+    width: 100%;
+    /* Ensure the 1-line message is perfectly centered in the 1 or 2 rows left */
+    height: 100%;
+    content-align: center middle;
+}
+
+.tiny #small-message {
+    display: block;
+}
+
+.tiny Clock {
+    display: none;
+}
+
+Clock {
+    width: auto;
+    /* Force height to exactly what Digits needs */
+    height: 3;
+}
+
+Footer {
+    height: 1;
+}
